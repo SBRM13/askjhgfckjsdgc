@@ -1,3 +1,5 @@
+name: Build GTA 5 Phone Mod
+
 on:
   push:
     branches: [ main, master ]
